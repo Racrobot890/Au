@@ -1,0 +1,8 @@
+npm install package-json
+import packageJson from 'package-json';
+
+console.log(await packageJson('ava'));
+//=> {name: 'ava', …}
+
+// Also works with scoped packages
+console.log(await packageJson('@sindresorhus/df'));
